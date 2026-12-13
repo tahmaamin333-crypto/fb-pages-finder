@@ -771,6 +771,45 @@ def import_harvest(path):
     log("استيراد: %d جديد، %d مرفوض، الإجمالي %d" % (added, skipped, len(rows)))
 
 
+def apply_issue_body():
+    """اقرا الموضوع والمكان من نص الإشعار وحدّث config.json."""
+    body = os.environ.get("ISSUE_BODY", "") or ""
+    cfg = dict(DEFAULT_CONFIG)
+    if os.path.exists(CONFIG_PATH):
+        try:
+            with open(CONFIG_PATH, encoding="utf-8") as f:
+                cfg.update(json.load(f))
+        except Exception:
+            pass
+    topic, place = "", ""
+    for line in body.splitlines():
+        line = line.strip().lstrip("-*•").strip()
+        if not line:
+            continue
+        parts = re.split(r"[:：]", line, 1)
+        if len(parts) < 2:
+            continue
+        label, value = parts[0].strip(), parts[1].strip()
+        if not value:
+            continue
+        if "موضوع" in label or label.lower() in ("topic", "subject"):
+            topic = value
+        elif "مكان" in label or label.lower() in ("place", "location", "city", "area"):
+            place = value
+    changed = []
+    if topic and topic != cfg.get("topic"):
+        cfg["topic"] = topic
+        changed.append("الموضوع: " + topic)
+    if place and place != cfg.get("place"):
+        cfg["place"] = place
+        changed.append("المكان: " + place)
+    cfg["updated_at"] = now_local()
+    with open(CONFIG_PATH, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    log("إعدادات الإشعار: " + (", ".join(changed) if changed else "مفيش تغيير"))
+
+
 def main():
     if "--import" in sys.argv:
         os.makedirs(DATA_DIR, exist_ok=True)
