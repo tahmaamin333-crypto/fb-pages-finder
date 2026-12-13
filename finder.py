@@ -467,7 +467,8 @@ def write_csv(path, rows):
         w = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
         w.writerow(COLUMNS)
         for r in rows:
-            w.writerow([r["name"], r["url"], r["topic"], r["place"], r["collected_at"], r["source"], r["status"]])
+            src = r.get("source") or ", ".join(r.get("engines", [])) or "بحث"
+        w.writerow([r["name"], r["url"], r["topic"], r["place"], r["collected_at"], src, r.get("status", "")])
 
 
 def write_xlsx(path, rows):
@@ -497,7 +498,7 @@ def write_xlsx(path, rows):
              '<col min="3" max="6" width="18" customWidth="1"/><col min="7" max="7" width="14" customWidth="1"/></cols>',
              '<sheetData>']
     all_rows = [COLUMNS] + [[r["name"], r["url"], r["topic"], r["place"], r["collected_at"],
-                             r["source"], r["status"]] for r in rows]
+                             (r.get("source") or ", ".join(r.get("engines", [])) or "بحث"), r.get("status", "")] for r in rows]
     for ri, row in enumerate(all_rows, start=1):
         cells = "".join(cell("%s%d" % (col(ci), ri), v) for ci, v in enumerate(row))
         lines.append('<row r="%d">%s</row>' % (ri, cells))
@@ -712,7 +713,68 @@ def collect(cfg, probe=False):
     return cands, sorted(set(engines_ok)), notes, per_engine
 
 
+def import_harvest(path):
+    """استيراد لينكات متجمّعة من متصفح حقيقي: كل سطر لينك ثم تاب ثم الاسم."""
+    cfg = load_config()
+    archive_path = os.path.join(DATA_DIR, "pages.json")
+    archive = {"pages": {}}
+    if os.path.exists(archive_path):
+        try:
+            with open(archive_path, encoding="utf-8") as f:
+                archive = json.load(f)
+        except Exception:
+            archive = {"pages": {}}
+    pages = archive.get("pages", {})
+    added = skipped = 0
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.rstrip("\n")
+            if not line.strip():
+                continue
+            parts = line.split("\t")
+            info = clean_url(parts[0].strip())
+            if not info:
+                skipped += 1
+                continue
+            key = info["id"] or info["slug"]
+            title = clean_title(parts[1]) if len(parts) > 1 else ""
+            old = pages.get(key)
+            if old:
+                if title:
+                    old["name"] = title
+                elif old.get("name"):
+                    old["name"] = clean_title(old["name"])
+                old["engines"] = sorted(set(old.get("engines", [])) | {"browser"})
+                old["collected_at"] = today_local()
+                continue
+            pages[key] = {
+                "url": info["url"], "slug": info["slug"], "id": info["id"],
+                "name": title or humanize(info["slug"]),
+                "topic": cfg["topic"], "place": cfg["place"],
+                "engines": ["browser"], "first_seen": today_local(),
+                "collected_at": today_local(), "verified": False,
+                "status": "صفحة (من نتيجة بحث جوجل)", "note": "من متصفح حقيقي",
+            }
+            added += 1
+    archive = {"updated_at": now_local(), "topic": cfg["topic"], "place": cfg["place"], "pages": pages}
+    with open(archive_path, "w", encoding="utf-8") as f:
+        json.dump(archive, f, ensure_ascii=False, indent=1)
+    rows = sorted(pages.values(), key=lambda p: (p.get("collected_at", ""), p.get("name", "")), reverse=True)
+    write_csv(os.path.join(DATA_DIR, "pages.csv"), rows)
+    write_xlsx(os.path.join(DATA_DIR, "pages.xlsx"), rows)
+    stats = {"last_run": now_local(), "topic": cfg["topic"], "place": cfg["place"],
+             "total": len(rows), "new_this_run": added, "engines_ok": ["browser"], "engine_notes": {}}
+    with open(os.path.join(DATA_DIR, "last_run.json"), "w", encoding="utf-8") as f:
+        json.dump(stats, f, ensure_ascii=False, indent=1)
+    write_dashboard(cfg, rows, stats)
+    log("استيراد: %d جديد، %d مرفوض، الإجمالي %d" % (added, skipped, len(rows)))
+
+
 def main():
+    if "--import" in sys.argv:
+        os.makedirs(DATA_DIR, exist_ok=True)
+        import_harvest(sys.argv[sys.argv.index("--import") + 1])
+        return
     if "--from-issue" in sys.argv:
         apply_issue_body()
         return
@@ -818,9 +880,19 @@ def main():
         % (len(rows), sum(1 for p in rows if p.get("verified")), stats["new_this_run"]))
 
 
+CITY_SUFFIX = ("Cairo", "Giza", "Egypt", "Alexandria", "Qalyubia", "6th of October",
+                "القاهرة", "الجيزة", "مصر", "الإسكندرية")
+
+
 def clean_title(t):
-    t = re.sub(r"\s*[|\-–]\s*Facebook\s*$", "", (t or "").strip(), flags=re.I)
-    t = re.sub(r"\s+", " ", t).strip()
+    t = (t or "").strip()
+    t = re.sub(r"\s*[|\-–]\s*Facebook\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*Facebook\s*·.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*·\s*أكثر من.*$", "", t)
+    t = re.sub(r"\s*Facebook\s*$", "", t, flags=re.I)
+    for city in CITY_SUFFIX:
+        t = re.sub(r"\s*\|\s*%s\s*$" % re.escape(city), "", t)
+    t = re.sub(r"\s+", " ", t).strip(" |·-–")
     return t
 
 
