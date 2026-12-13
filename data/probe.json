@@ -1,68 +1,166 @@
 {
- "when": "2026-12-13 22:55",
- "topic": "حضانات أطفال",
- "place": "مصر",
- "engines": {
-  "duckduckgo": {
-   "queries": 4,
-   "candidates": 0,
-   "notes": [
-    "ddg status=202 bytes=15297",
-    "ddg status=202 bytes=15255",
-    "ddg status=202 bytes=15289",
-    "ddg status=202 bytes=15259"
-   ]
+ "when": "2026-12-13 20:56",
+ "results": [
+  {
+   "engine": "bing_gh",
+   "status": 200,
+   "bytes": 127958,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات github.com"
   },
-  "bing": {
-   "queries": 4,
-   "candidates": 0,
-   "notes": [
-    "bing cites=10",
-    "bing cites=10",
-    "bing cites=10",
-    "bing cites=7"
-   ]
+  {
+   "engine": "bing_fb_ar",
+   "status": 200,
+   "bytes": 101675,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
   },
-  "bing_rss": {
-   "queries": 4,
-   "candidates": 0,
-   "notes": [
-    "bing_rss items=0",
-    "bing_rss items=0",
-    "bing_rss items=0",
-    "bing_rss items=0"
-   ]
+  {
+   "engine": "bing_fb_en",
+   "status": 200,
+   "bytes": 142850,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
   },
-  "mojeek": {
-   "queries": 4,
-   "candidates": 0,
-   "notes": [
-    "mojeek status=403",
-    "mojeek status=403",
-    "mojeek status=403",
-    "mojeek status=403"
-   ]
+  {
+   "engine": "bing_fb_noop",
+   "status": 200,
+   "bytes": 124939,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
   },
-  "searx": {
-   "queries": 4,
-   "candidates": 0,
-   "notes": [
-    "https://searx.tiekoetter.com status=429 bytes=17",
-    "https://searx.tiekoetter.com status=429 bytes=17",
-    "https://searx.tiekoetter.com status=429 bytes=17",
-    "https://searx.tiekoetter.com status=429 bytes=17"
-   ]
+  {
+   "engine": "yahoo_fb",
+   "status": 500,
+   "bytes": 0,
+   "hits": 0,
+   "note": ""
   },
-  "google_cse": {
-   "queries": 4,
-   "candidates": 0,
-   "notes": [
-    "google_cse skipped (no key)",
-    "google_cse skipped (no key)",
-    "google_cse skipped (no key)",
-    "google_cse skipped (no key)"
-   ]
+  {
+   "engine": "dogpile_fb",
+   "status": 403,
+   "bytes": 919,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "ask_fb",
+   "status": 404,
+   "bytes": 2000,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "ecosia_fb",
+   "status": 403,
+   "bytes": 2000,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "startpage_fb",
+   "status": 200,
+   "bytes": 22097,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "marginalia_fb",
+   "status": 200,
+   "bytes": 37581,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "mojeek_alt_ua",
+   "status": 403,
+   "bytes": 352,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "ddg_lite_post",
+   "status": 202,
+   "bytes": 15269,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "google_fb",
+   "status": 200,
+   "bytes": 94359,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "google_nojs",
+   "status": 200,
+   "bytes": 94472,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "searx:searx.be",
+   "status": 200,
+   "bytes": 11324,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "searx:search.inetol.net",
+   "status": 200,
+   "bytes": 9130,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "searx:baresearch.org",
+   "status": 200,
+   "bytes": 7147,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "searx:search.hbubli.cc",
+   "status": 200,
+   "bytes": 7133,
+   "hits": 0,
+   "note": "200 بس مفيش لينكات facebook.com"
+  },
+  {
+   "engine": "searx:priv.au",
+   "status": 429,
+   "bytes": 17,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "searx:opnxng.com",
+   "status": 429,
+   "bytes": 17,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "searx:search.rhscz.eu",
+   "status": 429,
+   "bytes": 17,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "searx:searx.tiekoetter.com",
+   "status": 429,
+   "bytes": 17,
+   "hits": 0,
+   "note": ""
+  },
+  {
+   "engine": "searx:paulgo.io",
+   "status": 429,
+   "bytes": 17,
+   "hits": 0,
+   "note": ""
   }
- },
- "engines_ok": []
+ ]
 }
