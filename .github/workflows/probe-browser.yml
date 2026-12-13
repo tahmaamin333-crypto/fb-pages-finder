@@ -1,0 +1,25 @@
+name: فحص محركات من متصفح
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: تجهيز المتصفح
+        run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: فحص
+        run: python3 probe_browser.py
+      - name: حفظ
+        run: |
+          git config user.name "fb-pages-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "فحص محركات من متصفح"
+          git push
