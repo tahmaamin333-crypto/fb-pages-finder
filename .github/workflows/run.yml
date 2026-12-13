@@ -68,12 +68,19 @@ jobs:
           python3 - <<'PY' > /tmp/comment.md
           import json
           d = json.load(open("data/last_run.json", encoding="utf-8"))
-          print("تم التشغيل.")
+          new = d.get("new_this_run", 0)
+          print("تم تسجيل الطلب.")
           print()
           print("- الموضوع: %s" % d.get("topic", ""))
           print("- المكان: %s" % d.get("place", ""))
-          print("- إجمالي اللينكات في الشيت: %s" % d.get("total", 0))
           print()
-          print("النتيجة في تبويب «لينكات الصفحات» جوه الشيت، وبتظهر كمان في صفحة الأداة.")
+          print("البحث نفسه بيتنفّذ من جلسة المتصفح: فيسبوك ومحركات البحث بيرفضوا "
+                "الوصول الآلي من سيرفرات جيت هاب، فالتشغيل هنا بيسجّل الطلب ويجهّز الملفات بس.")
+          print("الشيت هيتحدّث بعد الحصاد من المتصفح، في نفس الملف ونفس التبويب.")
+          print()
+          if new:
+              print("صفوف جديدة اتضافت في التشغيل ده: %s" % new)
+          else:
+              print("مفيش صفوف جديدة في التشغيل ده. الصفوف القديمة زي ما هي (%s صف)." % d.get("total", 0))
           PY
           gh issue comment "$ISSUE_NUMBER" --body-file /tmp/comment.md
