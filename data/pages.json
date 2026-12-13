@@ -1,6 +1,279 @@
 {
- "updated_at": "2026-12-13 23:04",
+ "updated_at": "2026-12-13 23:07",
  "topic": "حضانات أطفال",
- "place": "القاهرة",
- "pages": {}
+ "place": "مصر",
+ "pages": {
+  "100057571055353": {
+   "url": "https://www.facebook.com/p/Kinder-Park-Nursery-Preschool-100057571055353",
+   "slug": "kinder-park-nursery-preschool-100057571055353",
+   "id": "100057571055353",
+   "name": "Kinder Park Nursery & Preschool",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100071423795155": {
+   "url": "https://www.facebook.com/p/Little-angels-Nursery-100071423795155",
+   "slug": "little-angels-nursery-100071423795155",
+   "id": "100071423795155",
+   "name": "Little angels Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61565379426047": {
+   "url": "https://www.facebook.com/p/Childhood-nursery-61565379426047",
+   "slug": "childhood-nursery-61565379426047",
+   "id": "61565379426047",
+   "name": "Childhood nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "littlegeniusacadmy": {
+   "url": "https://www.facebook.com/littleGeniusacadmy",
+   "slug": "littlegeniusacadmy",
+   "id": "",
+   "name": "Little Genius Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "flowerskids": {
+   "url": "https://www.facebook.com/flowerskids",
+   "slug": "flowerskids",
+   "id": "",
+   "name": "سلسلة حضانات فلاورز للغات بالهرم وفيصل وحدائق الأهرام",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "firststepnurseryandchildartworkshop": {
+   "url": "https://www.facebook.com/firststepnurseryandchildartworkshop",
+   "slug": "firststepnurseryandchildartworkshop",
+   "id": "",
+   "name": "First Step Nursery and Child Art Workshop",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "thenursery01": {
+   "url": "https://www.facebook.com/thenursery01",
+   "slug": "thenursery01",
+   "id": "",
+   "name": "The Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "minimenursery": {
+   "url": "https://www.facebook.com/minimenursery",
+   "slug": "minimenursery",
+   "id": "",
+   "name": "Mini Me Nursery & Playground",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "sesameclubnursery": {
+   "url": "https://www.facebook.com/sesameclubnursery",
+   "slug": "sesameclubnursery",
+   "id": "",
+   "name": "Sesame Club Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "littleflocktobemenursery": {
+   "url": "https://www.facebook.com/LittleFlockToBeMeNursery",
+   "slug": "littleflocktobemenursery",
+   "id": "",
+   "name": "Little Flock \"To be me\" Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "funtasticegypt": {
+   "url": "https://www.facebook.com/FuntasticEgypt",
+   "slug": "funtasticegypt",
+   "id": "",
+   "name": "Funtastic Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "cipnnursery": {
+   "url": "https://www.facebook.com/CIPNnursery",
+   "slug": "cipnnursery",
+   "id": "",
+   "name": "Cambridge International Preschool and Nursery - CIPN",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "hadanategypt": {
+   "url": "https://www.facebook.com/HadanatEgypt",
+   "slug": "hadanategypt",
+   "id": "",
+   "name": "دليل الحضانات في مصر",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "abgdapp": {
+   "url": "https://www.facebook.com/AbgdApp",
+   "slug": "abgdapp",
+   "id": "",
+   "name": "أبجد دليل أفضل حضانات ومدارس مصر",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "almazafree": {
+   "url": "https://www.facebook.com/almazafree",
+   "slug": "almazafree",
+   "id": "",
+   "name": "حضانات الجمعية الشرعية الماظة لحديثي الولادة",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100068494766752": {
+   "url": "https://www.facebook.com/p/%D8%AA%D8%A7%D8%B3%D9%8A%D8%B3-%D9%88%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%88%D9%81%D8%B1%D8%B4-%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84-100068494766752",
+   "slug": "%d8%aa%d8%a7%d8%b3%d9%8a%d8%b3-%d9%88%d8%aa%d8%ac%d9%87%d9%8a%d8%b2-%d9%88%d9%81%d8%b1%d8%b4-%d8%a7%d9%84%d8%ad%d8%b6%d8%a7%d9%86%d8%a7%d8%aa-%d9%88%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d8%b7%d9%81%d8%a7%d9%84-100068494766752",
+   "id": "100068494766752",
+   "name": "تاسيس وتجهيز وفرش الحضانات ورياض الاطفال",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61579126861952": {
+   "url": "https://www.facebook.com/p/%D8%AD%D8%B6%D8%A7%D9%86%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D9%8A%D9%84Nile-Kids-Nursery-61579126861952",
+   "slug": "%d8%ad%d8%b6%d8%a7%d9%86%d8%a9-%d8%a3%d8%b7%d9%81%d8%a7%d9%84-%d8%a7%d9%84%d9%86%d9%8a%d9%84nile-kids-nursery-61579126861952",
+   "id": "61579126861952",
+   "name": "حضانة أطفال النيل Nile Kids Nursery",
+   "topic": "حضانات أطفال",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  }
+ }
 }
