@@ -18,7 +18,7 @@ jobs:
         env:
           GOOGLE_CSE_KEY: ${{ secrets.GOOGLE_CSE_KEY }}
           GOOGLE_CSE_ID: ${{ secrets.GOOGLE_CSE_ID }}
-        run: python3 finder.py --probe
+        run: python3 probe_engines.py
       - name: حفظ نتيجة الفحص
         run: |
           git config user.name "fb-pages-bot"
