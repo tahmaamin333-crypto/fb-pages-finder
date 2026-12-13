@@ -863,6 +863,7 @@ def main():
         except Exception:
             archive = {"pages": {}}
     pages = archive.get("pages", {})
+    before_keys = set(pages.keys())
 
     # تحقق من أول max_pages صفحة جديدة
     limit = int(cfg.get("max_pages", 120))
@@ -918,7 +919,7 @@ def main():
         "topic": cfg["topic"],
         "place": cfg["place"],
         "total": len(rows),
-        "new_this_run": sum(1 for p in pages.values() if p.get("collected_at") == today_local()),
+        "new_this_run": len(set(pages.keys()) - before_keys),
         "engines_ok": engines_ok,
         "engine_notes": engine_notes,
     }
