@@ -1,7 +1,23 @@
 {
- "updated_at": "2026-12-13 23:22",
- "count": 17,
+ "updated_at": "2026-12-13 23:27",
+ "count": 21,
  "pages": [
+  {
+   "url": "https://www.facebook.com/61574753696749",
+   "slug": "61574753696749",
+   "id": "61574753696749",
+   "name": "مركز حضانات ميرامار للأطفال المبتسرين",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "HTTP 400 (فيسبوك رافض القراءة الآلية)"
+  },
   {
    "url": "https://www.facebook.com/flowerskids",
    "slug": "flowerskids",
@@ -24,15 +40,15 @@
    "id": "",
    "name": "دليل الحضانات في مصر",
    "topic": "حضانات أطفال",
-   "place": "مصر",
+   "place": "القاهرة",
    "engines": [
-    "browser"
+    "bing_rss"
    ],
    "first_seen": "2026-12-13",
    "collected_at": "2026-12-13",
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
-   "note": "من متصفح حقيقي"
+   "note": "HTTP 400 (فيسبوك رافض القراءة الآلية)"
   },
   {
    "url": "https://www.facebook.com/p/%D8%AD%D8%B6%D8%A7%D9%86%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D9%8A%D9%84Nile-Kids-Nursery-61579126861952",
@@ -88,15 +104,15 @@
    "id": "",
    "name": "أبجد دليل أفضل حضانات ومدارس مصر",
    "topic": "حضانات أطفال",
-   "place": "مصر",
+   "place": "القاهرة",
    "engines": [
-    "browser"
+    "bing_rss"
    ],
    "first_seen": "2026-12-13",
    "collected_at": "2026-12-13",
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
-   "note": "من متصفح حقيقي"
+   "note": "HTTP 400 (فيسبوك رافض القراءة الآلية)"
   },
   {
    "url": "https://www.facebook.com/thenursery01",
@@ -131,6 +147,22 @@
    "note": "من متصفح حقيقي"
   },
   {
+   "url": "https://www.facebook.com/nonoNursery",
+   "slug": "nononursery",
+   "id": "",
+   "name": "NoNo Nursery حضانة نونو",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "HTTP 400 (فيسبوك رافض القراءة الآلية)"
+  },
+  {
    "url": "https://www.facebook.com/minimenursery",
    "slug": "minimenursery",
    "id": "",
@@ -161,6 +193,22 @@
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/Little-angel-nursery-madinaty-100063795649698",
+   "slug": "little-angel-nursery-madinaty-100063795649698",
+   "id": "100063795649698",
+   "name": "Little angel nursery madinaty",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "HTTP 400 (فيسبوك رافض القراءة الآلية)"
   },
   {
    "url": "https://www.facebook.com/littleGeniusacadmy",
@@ -209,6 +257,22 @@
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/hadanty",
+   "slug": "hadanty",
+   "id": "",
+   "name": "Hadanty - دليل الحضانات المصرية",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "HTTP 400 (فيسبوك رافض القراءة الآلية)"
   },
   {
    "url": "https://www.facebook.com/FuntasticEgypt",
