@@ -561,6 +561,11 @@ def write_dashboard(cfg, pages, stats):
                    .replace("{{ROWS}}", rows or "<tr><td colspan=\"5\">لسه مفيش لينكات.</td></tr>"))
     with open(os.path.join(DOCS_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_out)
+    # نسخة JSON للصفحة لو احتاجتها لاحقًا (مش الصفحة بتعتمد عليها دلوقتي)
+    os.makedirs(os.path.join(DOCS_DIR, "data"), exist_ok=True)
+    with open(os.path.join(DOCS_DIR, "data", "pages.json"), "w", encoding="utf-8") as f:
+        json.dump({"updated_at": stats.get("last_run", ""), "count": len(pages),
+                   "pages": pages[:300]}, f, ensure_ascii=False, indent=1)
 
 
 def esc_html(s):
