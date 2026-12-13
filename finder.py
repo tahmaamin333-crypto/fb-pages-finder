@@ -468,7 +468,8 @@ def write_csv(path, rows):
         w.writerow(COLUMNS)
         for r in rows:
             src = r.get("source") or ", ".join(r.get("engines", [])) or "بحث"
-        w.writerow([r["name"], r["url"], r["topic"], r["place"], r["collected_at"], src, r.get("status", "")])
+            w.writerow([r["name"], r["url"], r["topic"], r["place"], r["collected_at"],
+                        src, r.get("status", "")])
 
 
 def write_xlsx(path, rows):
