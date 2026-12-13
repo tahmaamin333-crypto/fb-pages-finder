@@ -557,7 +557,11 @@ def write_dashboard(cfg, pages, stats):
                    .replace("{{PLACE}}", esc_html(cfg.get("place", "")))
                    .replace("{{COUNT}}", str(len(pages)))
                    .replace("{{LAST_RUN}}", esc_html(stats.get("last_run", "")))
-                   .replace("{{ENGINES}}", esc_html(", ".join(stats.get("engines_ok", [])) or "—"))
+                   .replace("{{ENGINES}}", esc_html(", ".join(
+                       {"browser": "متصفح حقيقي", "google": "جوجل", "bing": "بينج",
+                        "duckduckgo": "DuckDuckGo", "mojeek": "Mojeek", "searx": "SearXNG",
+                        "google_cse": "Google CSE"}.get(e, e)
+                       for e in stats.get("engines_ok", [])) or "—"))
                    .replace("{{ROWS}}", rows or "<tr><td colspan=\"5\">لسه مفيش لينكات.</td></tr>"))
     with open(os.path.join(DOCS_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_out)
