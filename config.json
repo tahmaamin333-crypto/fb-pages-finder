@@ -1,9 +1,16 @@
 {
   "topic": "حضانات أطفال",
-  "place": "مصر",
+  "place": "القاهرة",
   "max_pages": 120,
   "max_queries_per_engine": 4,
-  "engines": ["duckduckgo", "bing", "bing_rss", "mojeek", "searx", "google_cse"],
+  "engines": [
+    "duckduckgo",
+    "bing",
+    "bing_rss",
+    "mojeek",
+    "searx",
+    "google_cse"
+  ],
   "searx_instances": [
     "https://searx.be",
     "https://search.inetol.net",
@@ -14,5 +21,5 @@
   ],
   "verify": true,
   "settings_sheet": "",
-  "updated_at": "2026-12-13 22:50"
+  "updated_at": "2026-12-13 23:16"
 }
