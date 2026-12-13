@@ -46,6 +46,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: تجهيز المتصفح
+        run: pip install playwright && python -m playwright install --with-deps chromium
       - name: تحديث الإعدادات من الإشعار
         if: github.event_name == 'issues'
         run: python3 finder.py --from-issue
