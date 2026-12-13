@@ -8,7 +8,7 @@
 | الحاجة | القيمة |
 |---|---|
 | الريبو | `tahmaamin333-crypto/fb-pages-finder` |
-| توكن جيت هاب للكتابة | توكن مؤقت (fine-grained، ريبو واحد، صلاحيات Contents + Workflows + Actions + Secrets). اطلبه من الـparent. متكتبوش في أي ملف ولا في أي رسالة. |
+| توكن جيت هاب للكتابة | محفوظ في الـvault باسم **`github-fb-pages-finder`** (نوع login، الموقع github.com، صلاحيات Contents + Workflows + Actions + Secrets على الريبو ده). تجيبه بالأمر: `tools vault write-file --name github-fb-pages-finder --key password --return-channel telegram` — بيرجّع مسار ملف خاص (0600) فيه التوكن، وتقراه جوه الأمر نفسه `$(cat <PATH>)` وتمسح الملف بعد ما تخلص. لو رجّع `sandbox_not_allowed` مع `approval_url`: ابعت اللينك للـparent زي ما هو واستنى موافقته، ومتحاولش تكتب التوكن بنفسك في أي ملف ولا رسالة ولا في الريبو. |
 | متصفح بجلسة المستخدم | `tools cloud_browser_scheduler acquire --config config-a --save-cookies` |
 | الشيت الثابت | `1q1TPo0MiLp6HySRx-u9X6C6RSfZFpLFJ_nrXpiRCGm0` — تبويب «لينكات الصفحات» |
 | صفحة الأداة | https://tahmaamin333-crypto.github.io/fb-pages-finder/ |
@@ -149,7 +149,8 @@ tools cloud_browser execute-js --lease-id <LEASE> --tab-id <TAB> --json \
    python3 -c "import openpyxl;print(openpyxl.load_workbook('data/pages.xlsx').active.max_row)"
    ```
 
-4. ادفع الملفات بالتوكن (PUT على Contents API، مسار الملف + base64 للمحتوى + `sha` لو الملف موجود):
+4. ادفع الملفات بالتوكن اللي جبته من الـvault (الخطوة اللي فوق)، من غير ما تطبعه في أي مخرَج.
+   PUT على Contents API: مسار الملف + base64 للمحتوى + `sha` لو الملف موجود:
 
    ```
    PUT https://api.github.com/repos/tahmaamin333-crypto/fb-pages-finder/contents/<path>
