@@ -1,0 +1,18 @@
+{
+  "topic": "حضانات أطفال",
+  "place": "مصر",
+  "max_pages": 120,
+  "max_queries_per_engine": 4,
+  "engines": ["duckduckgo", "bing", "bing_rss", "mojeek", "searx", "google_cse"],
+  "searx_instances": [
+    "https://searx.be",
+    "https://search.inetol.net",
+    "https://baresearch.org",
+    "https://search.hbubli.cc",
+    "https://priv.au",
+    "https://searx.tiekoetter.com"
+  ],
+  "verify": true,
+  "settings_sheet": "",
+  "updated_at": "2026-12-13 22:50"
+}
