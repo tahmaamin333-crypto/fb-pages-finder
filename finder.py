@@ -352,19 +352,81 @@ ENGINE_FUNCS = {
 }
 
 
+
+# ---------------------------------------------------------------- browser search
+def browser_search(queries, engines=("google", "bing"), per_query_pages=1):
+    """بحث حقيقي بمتصفح Chromium (Playwright). بيرجع (candidates, notes)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as e:  # noqa: BLE001
+        return [], {"browser": "playwright مش متاح: %s" % e}
+    cands, notes = [], {}
+    urls = []
+    for q in queries:
+        urls.append(("google", q, 0))
+        if per_query_pages > 1:
+            urls.append(("google", q, 10))
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True, args=["--no-sandbox", "--disable-blink-features=AutomationControlled"])
+        ctx = browser.new_context(
+            locale="ar-EG", timezone_id="Africa/Cairo",
+            user_agent=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                        "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"),
+            viewport={"width": 1366, "height": 900})
+        for eng, q, start in urls:
+            if eng == "google":
+                url = "https://www.google.com/search?q=%s&num=30&hl=ar&gl=eg" % urllib.parse.quote(q)
+                if start:
+                    url += "&start=%d" % start
+            page = ctx.new_page()
+            try:
+                page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(2500)
+                # صفحة موافقة الكوكيز
+                try:
+                    for txt in ("Accept all", "قبول الكل", "أوافق"):
+                        b = page.query_selector("button:has-text('%s')" % txt)
+                        if b:
+                            b.click()
+                            page.wait_for_timeout(1200)
+                            break
+                except Exception:
+                    pass
+                got = page.evaluate("""() => Array.from(document.querySelectorAll('a[href]'))
+                    .map(a => ({href: a.href, text: (a.innerText || '').trim()}))""")
+                n = 0
+                for item in got:
+                    info = clean_url(item.get("href", ""))
+                    if not info:
+                        continue
+                    title = clean_title(item.get("text", ""))
+                    cands.append({"url": info["url"], "slug": info["slug"], "id": info["id"],
+                                  "engine": eng, "title": title})
+                    n += 1
+                notes["%s:%s" % (eng, q[:40])] = "%d candidate(s)" % n
+                log("  %-8s %-48s -> %d" % (eng, q[:48], n))
+            except Exception as e:  # noqa: BLE001
+                notes["%s:%s" % (eng, q[:40])] = "ERR %s" % str(e)[:120]
+                log("  %-8s %-48s -> ERR %s" % (eng, q[:48], str(e)[:80]))
+            finally:
+                page.close()
+            time.sleep(1.5)
+        browser.close()
+    return cands, notes
+
+
 # ---------------------------------------------------------------- queries
 def build_queries(topic, place):
     t = (topic or "").strip()
     p = (place or "").strip()
     qs = []
-    if p:
-        qs.append('site:facebook.com "%s" "%s"' % (t, p))
-        qs.append("site:facebook.com %s %s" % (t, p))
     qs.append('site:facebook.com "%s"' % t)
     qs.append("site:facebook.com %s" % t)
     if p:
-        qs.append('"%s" "%s" facebook' % (t, p))
-    qs.append('"%s" facebook صفحة' % t)
+        qs.append("site:facebook.com %s %s" % (t, p))
+    qs.append("site:facebook.com/pages %s" % t)
+    if p:
+        qs.append('"%s" "%s" facebook صفحة' % (t, p))
     seen, out = set(), []
     for q in qs:
         if q not in seen:
@@ -397,7 +459,7 @@ def verify_page(url):
 
 
 # ---------------------------------------------------------------- outputs
-COLUMNS = ["اسم الصفحة", "اللينك", "الموضوع", "المكان", "تاريخ الجمع", "المصدر", "متحقَّق منه"]
+COLUMNS = ["اسم الصفحة", "اللينك", "الموضوع", "المكان", "تاريخ الجمع", "المصدر", "حالة اللينك"]
 
 
 def write_csv(path, rows):
@@ -405,7 +467,7 @@ def write_csv(path, rows):
         w = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
         w.writerow(COLUMNS)
         for r in rows:
-            w.writerow([r["name"], r["url"], r["topic"], r["place"], r["collected_at"], r["source"], r["verified"]])
+            w.writerow([r["name"], r["url"], r["topic"], r["place"], r["collected_at"], r["source"], r["status"]])
 
 
 def write_xlsx(path, rows):
@@ -435,7 +497,7 @@ def write_xlsx(path, rows):
              '<col min="3" max="6" width="18" customWidth="1"/><col min="7" max="7" width="14" customWidth="1"/></cols>',
              '<sheetData>']
     all_rows = [COLUMNS] + [[r["name"], r["url"], r["topic"], r["place"], r["collected_at"],
-                             r["source"], r["verified"]] for r in rows]
+                             r["source"], r["status"]] for r in rows]
     for ri, row in enumerate(all_rows, start=1):
         cells = "".join(cell("%s%d" % (col(ci), ri), v) for ci, v in enumerate(row))
         lines.append('<row r="%d">%s</row>' % (ri, cells))
@@ -620,75 +682,34 @@ def load_settings_sheet(cfg):
 
 def collect(cfg, probe=False):
     queries = build_queries(cfg["topic"], cfg["place"])
-    engines = [e for e in cfg.get("engines", []) if e]
-    cands = []
-    engine_notes = {}
-    engines_ok = []
+    cands, notes = browser_search(queries, per_query_pages=int(cfg.get("pages_per_query", 1)))
+    engines_ok = sorted({c["engine"] for c in cands})
+    if not cands:
+        log("المتصفح ماجابش نتايج، بجرّب المحركات عبر HTTP")
+        engines = [e for e in cfg.get("engines", []) if e]
+        for eng in engines:
+            for q in queries[: int(cfg.get("max_queries_per_engine", 4))]:
+                if eng == "searx":
+                    got, note = q_searx(q, cfg.get("searx_instances", []))
+                else:
+                    fn = ENGINE_FUNCS.get(eng)
+                    if not fn:
+                        continue
+                    got, note = fn(q)
+                cands.extend(got)
+                if got:
+                    engines_ok.append(eng)
+                log("  %-12s %-45s -> %d" % (eng, q[:45], len(got)))
+                time.sleep(1.0)
     per_engine = {}
-    for eng in engines:
-        if probe:
-            per_engine[eng] = {"queries": 0, "candidates": 0, "notes": []}
-        n = 0
-        for q in queries[: int(cfg.get("max_queries_per_engine", 4))]:
-            if eng == "searx":
-                got, note = q_searx(q, cfg.get("searx_instances", []))
-            else:
-                fn = ENGINE_FUNCS.get(eng)
-                if not fn:
-                    continue
-                got, note = fn(q)
-            n += len(got)
-            cands.extend(got)
-            if probe:
-                per_engine[eng]["queries"] += 1
-                per_engine[eng]["candidates"] += len(got)
-                if note:
-                    per_engine[eng]["notes"].append(note[:200])
-            log("  %-12s %-45s -> %d" % (eng, q[:45], len(got)))
-            time.sleep(1.0)
-        engine_notes[eng] = "%d candidate(s)" % n
-        if n:
-            engines_ok.append(eng)
-    return cands, engines_ok, engine_notes, per_engine
-
-
-def apply_issue_body():
-    """اقرا الموضوع والمكان من نص الإشعار اللي المستخدم عمله وحدّث config.json."""
-    body = os.environ.get("ISSUE_BODY", "") or ""
-    cfg = dict(DEFAULT_CONFIG)
-    if os.path.exists(CONFIG_PATH):
-        try:
-            with open(CONFIG_PATH, encoding="utf-8") as f:
-                cfg.update(json.load(f))
-        except Exception:
-            pass
-    topic, place = "", ""
-    for line in body.splitlines():
-        line = line.strip().lstrip("-*•").strip()
-        if not line:
-            continue
-        parts = re.split(r"[:：]", line, 1)
-        if len(parts) < 2:
-            continue
-        label, value = parts[0].strip(), parts[1].strip()
-        if not value:
-            continue
-        if "موضوع" in label or label.lower() in ("topic", "subject"):
-            topic = value
-        elif "مكان" in label or label.lower() in ("place", "location", "city", "area"):
-            place = value
-    changed = []
-    if topic and topic != cfg.get("topic"):
-        cfg["topic"] = topic
-        changed.append("الموضوع: " + topic)
-    if place and place != cfg.get("place"):
-        cfg["place"] = place
-        changed.append("المكان: " + place)
-    cfg["updated_at"] = now_local()
-    with open(CONFIG_PATH, "w", encoding="utf-8") as f:
-        json.dump(cfg, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    log("إعدادات الإشعار: " + (", ".join(changed) if changed else "مفيش تغيير"))
+    for c in cands:
+        per_engine.setdefault(c["engine"], 0)
+        per_engine[c["engine"]] += 1
+    if probe:
+        with open(os.path.join(DATA_DIR, "probe.json"), "w", encoding="utf-8") as f:
+            json.dump({"when": now_local(), "topic": cfg["topic"], "place": cfg["place"],
+                       "notes": notes, "per_engine": per_engine}, f, ensure_ascii=False, indent=1)
+    return cands, sorted(set(engines_ok)), notes, per_engine
 
 
 def main():
@@ -758,11 +779,14 @@ def main():
             "first_seen": (old or {}).get("first_seen", today_local()),
             "collected_at": today_local(),
             "verified": bool(ok),
+            "status": "صفحة مؤكدة (التحميل نجح)" if ok else "صفحة (من نتيجة بحث جوجل)",
             "note": note,
         }
         if old:
             entry["first_seen"] = old.get("first_seen", entry["first_seen"])
             entry["verified"] = entry["verified"] or bool(old.get("verified"))
+            if entry["verified"]:
+                entry["status"] = "صفحة مؤكدة (التحميل نجح)"
             if not title and old.get("name"):
                 entry["name"] = old["name"]
         pages[key] = entry
