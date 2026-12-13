@@ -1,0 +1,68 @@
+{
+ "when": "2026-12-13 22:55",
+ "topic": "حضانات أطفال",
+ "place": "مصر",
+ "engines": {
+  "duckduckgo": {
+   "queries": 4,
+   "candidates": 0,
+   "notes": [
+    "ddg status=202 bytes=15297",
+    "ddg status=202 bytes=15255",
+    "ddg status=202 bytes=15289",
+    "ddg status=202 bytes=15259"
+   ]
+  },
+  "bing": {
+   "queries": 4,
+   "candidates": 0,
+   "notes": [
+    "bing cites=10",
+    "bing cites=10",
+    "bing cites=10",
+    "bing cites=7"
+   ]
+  },
+  "bing_rss": {
+   "queries": 4,
+   "candidates": 0,
+   "notes": [
+    "bing_rss items=0",
+    "bing_rss items=0",
+    "bing_rss items=0",
+    "bing_rss items=0"
+   ]
+  },
+  "mojeek": {
+   "queries": 4,
+   "candidates": 0,
+   "notes": [
+    "mojeek status=403",
+    "mojeek status=403",
+    "mojeek status=403",
+    "mojeek status=403"
+   ]
+  },
+  "searx": {
+   "queries": 4,
+   "candidates": 0,
+   "notes": [
+    "https://searx.tiekoetter.com status=429 bytes=17",
+    "https://searx.tiekoetter.com status=429 bytes=17",
+    "https://searx.tiekoetter.com status=429 bytes=17",
+    "https://searx.tiekoetter.com status=429 bytes=17"
+   ]
+  },
+  "google_cse": {
+   "queries": 4,
+   "candidates": 0,
+   "notes": [
+    "google_cse skipped (no key)",
+    "google_cse skipped (no key)",
+    "google_cse skipped (no key)",
+    "google_cse skipped (no key)"
+   ]
+  }
+ },
+ "engines_ok": []
+}
