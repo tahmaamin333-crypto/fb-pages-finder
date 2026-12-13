@@ -1,11 +1,15 @@
 {
- "last_run": "2026-12-13 23:07",
+ "last_run": "2026-12-13 23:19",
  "topic": "حضانات أطفال",
- "place": "مصر",
+ "place": "القاهرة",
  "total": 17,
- "new_this_run": 0,
- "engines_ok": [
-  "browser"
- ],
- "engine_notes": {}
+ "new_this_run": 17,
+ "engines_ok": [],
+ "engine_notes": {
+  "google:site:facebook.com \"حضانات أطفال\"": "0 candidate(s)",
+  "google:site:facebook.com حضانات أطفال": "0 candidate(s)",
+  "google:site:facebook.com حضانات أطفال القاهرة": "0 candidate(s)",
+  "google:site:facebook.com/pages حضانات أطفال": "0 candidate(s)",
+  "google:\"حضانات أطفال\" \"القاهرة\" facebook صفحة": "0 candidate(s)"
+ }
 }
