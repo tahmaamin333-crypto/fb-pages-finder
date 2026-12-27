@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 16:38",
+ "updated_at": "2026-12-27 16:45",
  "topic": "مزارع",
  "place": "مصر",
  "pages": {
@@ -271,6 +271,246 @@
    ],
    "first_seen": "2026-12-13",
    "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "AljizaFarm": {
+   "url": "https://www.facebook.com/AljizaFarm",
+   "slug": "AljizaFarm",
+   "id": "AljizaFarm",
+   "name": "مزرعة و شاليه الجيزة :: Al Jizah Farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "ElQasmiy2": {
+   "url": "https://www.facebook.com/ElQasmiy2",
+   "slug": "ElQasmiy2",
+   "id": "ElQasmiy2",
+   "name": "مزارع مصر للاستثمار الزراعي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "MarhabFarms": {
+   "url": "https://www.facebook.com/MarhabFarms",
+   "slug": "MarhabFarms",
+   "id": "MarhabFarms",
+   "name": "Marhab Farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "bahgatfarms": {
+   "url": "https://www.facebook.com/bahgatfarms",
+   "slug": "bahgatfarms",
+   "id": "bahgatfarms",
+   "name": "Bahgat Farms - مزرعة آل بهجت",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "egyptfarms2018": {
+   "url": "https://www.facebook.com/egyptfarms2018",
+   "slug": "egyptfarms2018",
+   "id": "egyptfarms2018",
+   "name": "Egypt Farms - مزارع مصر",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "elSenussi1": {
+   "url": "https://www.facebook.com/elSenussi1",
+   "slug": "elSenussi1",
+   "id": "elSenussi1",
+   "name": "مزارع الريف المصري للبيع والايجار",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "mansourfarms": {
+   "url": "https://www.facebook.com/mansourfarms",
+   "slug": "mansourfarms",
+   "id": "mansourfarms",
+   "name": "مزارع منصور Mansour Farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "moazsranch": {
+   "url": "https://www.facebook.com/moazsranch",
+   "slug": "moazsranch",
+   "id": "moazsranch",
+   "name": "Moaz 's Ranch مزارع معاذ",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "rahayafarm": {
+   "url": "https://www.facebook.com/rahayafarm",
+   "slug": "rahayafarm",
+   "id": "rahayafarm",
+   "name": "Rahaya farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61553383551111": {
+   "url": "https://www.facebook.com/p/دريم-فارم-Dream-Farm-61553383551111",
+   "slug": "دريم-فارم-Dream-Farm-61553383551111",
+   "id": "61553383551111",
+   "name": "دريم فارم - Dream Farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61552685027349": {
+   "url": "https://www.facebook.com/p/مزارع-السلطان-للإنتاج-الحيواني-El-Sultan-Farms-61552685027349",
+   "slug": "مزارع-السلطان-للإنتاج-الحيواني-El-Sultan-Farms-61552685027349",
+   "id": "61552685027349",
+   "name": "مزارع السلطان للإنتاج الحيواني El Sultan Farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100076537274978": {
+   "url": "https://www.facebook.com/p/مزارع-الفرعون-100076537274978",
+   "slug": "مزارع-الفرعون-100076537274978",
+   "id": "100076537274978",
+   "name": "مزارع الفرعون",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61594106994256": {
+   "url": "https://www.facebook.com/p/مزارع-سعودي-61594106994256",
+   "slug": "مزارع-سعودي-61594106994256",
+   "id": "61594106994256",
+   "name": "مزارع سعودي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100064573094242": {
+   "url": "https://www.facebook.com/p/مزارع-مصر-السعودية-100064573094242",
+   "slug": "مزارع-مصر-السعودية-100064573094242",
+   "id": "100064573094242",
+   "name": "مزارع مصر السعودية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100072185702629": {
+   "url": "https://www.facebook.com/p/مزارع-مصر-100072185702629",
+   "slug": "مزارع-مصر-100072185702629",
+   "id": "100072185702629",
+   "name": "مزارع مصر",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-27",
+   "collected_at": "2026-12-27",
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من متصفح حقيقي"
