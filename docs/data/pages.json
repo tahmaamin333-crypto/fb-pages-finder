@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28 17:00",
- "count": 87,
+ "updated_at": "2026-12-28 17:20",
+ "count": 91,
  "pages": [
   {
    "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%87%D8%A8-%D8%A7%D9%84%D8%B1%D9%8A%D8%AD-%D9%84%D9%84%D9%85%D8%A7%D8%B9%D8%B2-%D8%A7%D9%84%D8%A8%D9%88%D8%B1-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85-100063871363099",
@@ -1393,6 +1393,70 @@
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/61574753696749",
+   "slug": "61574753696749",
+   "id": "61574753696749",
+   "name": "مركز حضانات ميرامار للأطفال المبتسرين",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من نتيجة بحث Bing RSS"
+  },
+  {
+   "url": "https://www.facebook.com/nonoNursery",
+   "slug": "nononursery",
+   "id": "",
+   "name": "NoNo Nursery حضانة نونو",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من نتيجة بحث Bing RSS"
+  },
+  {
+   "url": "https://www.facebook.com/p/Little-angel-nursery-madinaty-100063795649698",
+   "slug": "little-angel-nursery-madinaty-100063795649698",
+   "id": "100063795649698",
+   "name": "Little angel nursery madinaty",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من نتيجة بحث Bing RSS"
+  },
+  {
+   "url": "https://www.facebook.com/hadanty",
+   "slug": "hadanty",
+   "id": "",
+   "name": "Hadanty - دليل الحضانات المصرية",
+   "topic": "حضانات أطفال",
+   "place": "القاهرة",
+   "engines": [
+    "bing_rss"
+   ],
+   "first_seen": "2026-12-13",
+   "collected_at": "2026-12-13",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من نتيجة بحث Bing RSS"
   }
  ]
 }
