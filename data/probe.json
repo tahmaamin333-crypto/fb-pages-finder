@@ -1,31 +1,31 @@
 {
- "when": "2026-12-13 20:56",
+ "when": "2026-12-29 05:41",
  "results": [
   {
    "engine": "bing_gh",
    "status": 200,
-   "bytes": 127958,
+   "bytes": 121409,
    "hits": 0,
    "note": "200 بس مفيش لينكات github.com"
   },
   {
    "engine": "bing_fb_ar",
    "status": 200,
-   "bytes": 101675,
+   "bytes": 102150,
    "hits": 0,
    "note": "200 بس مفيش لينكات facebook.com"
   },
   {
    "engine": "bing_fb_en",
    "status": 200,
-   "bytes": 142850,
+   "bytes": 121901,
    "hits": 0,
    "note": "200 بس مفيش لينكات facebook.com"
   },
   {
    "engine": "bing_fb_noop",
    "status": 200,
-   "bytes": 124939,
+   "bytes": 118552,
    "hits": 0,
    "note": "200 بس مفيش لينكات facebook.com"
   },
@@ -67,7 +67,7 @@
   {
    "engine": "marginalia_fb",
    "status": 200,
-   "bytes": 37581,
+   "bytes": 37580,
    "hits": 0,
    "note": "200 بس مفيش لينكات facebook.com"
   },
@@ -81,21 +81,21 @@
   {
    "engine": "ddg_lite_post",
    "status": 202,
-   "bytes": 15269,
+   "bytes": 15257,
    "hits": 0,
    "note": ""
   },
   {
    "engine": "google_fb",
    "status": 200,
-   "bytes": 94359,
+   "bytes": 95093,
    "hits": 0,
    "note": "200 بس مفيش لينكات facebook.com"
   },
   {
    "engine": "google_nojs",
    "status": 200,
-   "bytes": 94472,
+   "bytes": 94909,
    "hits": 0,
    "note": "200 بس مفيش لينكات facebook.com"
   },
