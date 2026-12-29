@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 03:20",
+ "updated_at": "2026-12-29 09:15",
  "topic": "مزارع",
  "place": "مصر",
  "pages": {
@@ -1458,6 +1458,246 @@
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من نتيجة بحث Bing RSS"
+  },
+  "100075468265865": {
+   "url": "https://www.facebook.com/p/El-Mohandes-Farms-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3-100075468265865",
+   "slug": "el-mohandes-farms-مزارع-المهندس-100075468265865",
+   "id": "100075468265865",
+   "name": "El Mohandes Farms مزارع المهندس",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "egyaliafarms": {
+   "url": "https://www.facebook.com/egyaliafarms",
+   "slug": "egyaliafarms",
+   "id": "",
+   "name": "مزارع عالية - منفذ بيع أسيوط",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "freddysgoatfarm": {
+   "url": "https://www.facebook.com/freddysgoatfarm",
+   "slug": "freddysgoatfarm",
+   "id": "",
+   "name": "مزرعة ماعز فريديز مصر - Freddy's Goat Farm Egypt",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61558960433370": {
+   "url": "https://www.facebook.com/p/%D8%AD%D9%84%D9%8A%D8%A8-%D9%88-%D8%AC%D8%A8%D9%86-%D9%85%D8%A7%D8%B9%D8%B2-%D9%81%D9%8A-%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%87%D9%85%D8%B3-%D9%84%D9%84%D8%A7%D9%84%D8%A8%D8%A7%D9%86-61558960433370",
+   "slug": "حليب-و-جبن-ماعز-في-مزرعة-همس-للالبان-61558960433370",
+   "id": "61558960433370",
+   "name": "حليب و جبن ماعز في مزرعة همس للالبان",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100068595244918": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9-100068595244918",
+   "slug": "مزارع-الإسماعيلية-100068595244918",
+   "id": "100068595244918",
+   "name": "مزارع الإسماعيلية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "mzar.bwrs.yd": {
+   "url": "https://www.facebook.com/mzar.bwrs.yd",
+   "slug": "mzar.bwrs.yd",
+   "id": "",
+   "name": "مزارع بورسعيد",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "mzar.sman.asywt.klha": {
+   "url": "https://www.facebook.com/mzar.sman.asywt.klha",
+   "slug": "mzar.sman.asywt.klha",
+   "id": "",
+   "name": "مزارع سمان اسيوط كلها",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100051412332325": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%B3%D9%88%D9%87%D8%A7%D8%AC-100051412332325",
+   "slug": "مزارع-سوهاج-100051412332325",
+   "id": "100051412332325",
+   "name": "مزارع سوهاج",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "wesohag": {
+   "url": "https://www.facebook.com/Wesohag",
+   "slug": "wesohag",
+   "id": "",
+   "name": "مزارع سوهاج",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61591706458412": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D8%AF%D9%82%D8%A7%D8%A1-%D9%84%D9%84%D8%A7%D8%B1%D8%A7%D9%86%D8%A8-61591706458412",
+   "slug": "مزرعة-الأصدقاء-للارانب-61591706458412",
+   "id": "61591706458412",
+   "name": "مزرعة الأصدقاء للارانب",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100076464022785": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%87%D8%B1%D8%A9-%D9%84%D9%84%D8%AB%D8%B1%D9%88%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9-100076464022785",
+   "slug": "مزرعة-الجوهرة-للثروة-الحيوانية-100076464022785",
+   "id": "100076464022785",
+   "name": "مزرعة الجوهرة للثروة الحيوانية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "boerfarm": {
+   "url": "https://www.facebook.com/boerfarm",
+   "slug": "boerfarm",
+   "id": "",
+   "name": "مزرعة السويفى لماعز البور",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100064225594812": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%B9%D9%8A%D8%B3%D9%89-%D9%84%D9%84%D8%B3%D9%85%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF-100064225594812",
+   "slug": "مزرعة-عيسى-للسمان-والدواجن-بورسعيد-100064225594812",
+   "id": "100064225594812",
+   "name": "مزرعة عيسى للسمان والدواجن بورسعيد",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "elghrabawyfarms": {
+   "url": "https://www.facebook.com/elghrabawyfarms",
+   "slug": "elghrabawyfarms",
+   "id": "",
+   "name": "مزرعه الخير للانتاج الحيواني",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61589313840759": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D9%87-%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D9%87-%D9%84%D9%84%D8%A7%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A-61589313840759",
+   "slug": "مزرعه-العمده-للانتاج-الحيواني-61589313840759",
+   "id": "61589313840759",
+   "name": "مزرعه العمده للانتاج الحيواني",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-29",
+   "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
   }
  }
 }
