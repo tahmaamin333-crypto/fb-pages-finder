@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 00:55",
+ "updated_at": "2026-12-30 09:18",
  "topic": "مزارع",
  "place": "مصر",
  "pages": {
@@ -1695,6 +1695,294 @@
    ],
    "first_seen": "2026-12-29",
    "collected_at": "2026-12-29",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100090567008400": {
+   "url": "https://www.facebook.com/p/Luxor-Farm-%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D8%B1-100090567008400",
+   "slug": "luxor-farm-مزرعة-الاقصر-100090567008400",
+   "id": "100090567008400",
+   "name": "Luxor Farm مزرعة الاقصر",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "siwafarms": {
+   "url": "https://www.facebook.com/SiwaFarms",
+   "slug": "siwafarms",
+   "id": "",
+   "name": "Siwa Farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61564431849641": {
+   "url": "https://www.facebook.com/p/Siwa-Farms-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%B3%D9%8A%D9%88%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-61564431849641",
+   "slug": "siwa-farms-مزارع-سيوة-للاستثمار-والإستصلاح-الزراعي-61564431849641",
+   "id": "61564431849641",
+   "name": "Siwa Farms مزارع سيوة للاستثمار والإستصلاح الزراعي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "luxorconfarm": {
+   "url": "https://www.facebook.com/Luxorconfarm",
+   "slug": "luxorconfarm",
+   "id": "",
+   "name": "مزارع مجموعة الأقصر - جمعية عرابي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "ibnhaggag": {
+   "url": "https://www.facebook.com/ibnhaggag",
+   "slug": "ibnhaggag",
+   "id": "",
+   "name": "Ibn Haggag Farm - مزرعة ابن حجاج",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61590675805376": {
+   "url": "https://www.facebook.com/p/%D8%AA%D9%85%D9%88%D8%B1-61590675805376",
+   "slug": "تمور-61590675805376",
+   "id": "61590675805376",
+   "name": "مزرعة الجمعية الشرعية - تمور",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100063129584857": {
+   "url": "https://www.facebook.com/p/%D8%AE%D9%8A%D8%B1-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%A7%D8%B3%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D9%87-100063129584857",
+   "slug": "خير-مزارع-اسوان-الطبيعيه-100063129584857",
+   "id": "100063129584857",
+   "name": "خير مزارع اسوان الطبيعيه",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100063945108513": {
+   "url": "https://www.facebook.com/p/%D8%B3%D9%8A%D9%88%D8%A9-%D8%A7%D9%8A%D8%B1%D8%AB-%D9%84%D9%84%D8%A5%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-100063945108513",
+   "slug": "سيوة-ايرث-للإستثمار-والتنمية-الزراعية-100063945108513",
+   "id": "100063945108513",
+   "name": "سيوة ايرث للإستثمار والتنمية الزراعية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61568042730439": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%A7%D8%B9%D8%B2-%D8%A8%D9%88%D8%B1-%D8%A8%D9%86%D9%8A-%D9%85%D8%B2%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7-%D9%85%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9%D9%84%D8%A7%D8%A1%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A7%D8%A3%D8%AD%D9%85%D8%AF-%D8%B1%D8%B4%D8%A7%D8%AF-61568042730439",
+   "slug": "ماعز-بور-بني-مزار-المنيا-مصالح-علاءالدين-اأحمد-رشاد-61568042730439",
+   "id": "61568042730439",
+   "name": "ماعز بور بني مزار المنيا مصالح علاءالدين اأحمد رشاد",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "1475341695873593": {
+   "url": "https://www.facebook.com/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D9%82%D9%86%D8%A7-%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A7%D8%AD%D9%85%D8%B1-%D9%84%D9%84%D8%A7%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-1475341695873593",
+   "slug": "مجموعة-مزارع-قنا-الاقصر-البحر-الاحمر-للانتاج-الدواجن-1475341695873593",
+   "id": "1475341695873593",
+   "name": "مجموعة مزارع قنا الاقصر البحر الاحمر للانتاج الدواجن",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "102893825849580": {
+   "url": "https://www.facebook.com/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%B3%D9%85%D9%83-%D8%A7%D8%B3%D9%88%D8%A7%D9%86-102893825849580",
+   "slug": "مزارع-سمك-اسوان-102893825849580",
+   "id": "102893825849580",
+   "name": "مزارع سمك اسوان",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61556327245136": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%B3%D9%8A%D9%88%D8%A9-61556327245136",
+   "slug": "مزارع-سيوة-61556327245136",
+   "id": "61556327245136",
+   "name": "مزارع سيوة",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100023594875496": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D9%82%D9%86%D8%A7-100023594875496",
+   "slug": "مزارع-قنا-100023594875496",
+   "id": "100023594875496",
+   "name": "مزارع قنا",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "110877247711108": {
+   "url": "https://www.facebook.com/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D9%82%D9%86%D8%A7-110877247711108",
+   "slug": "مزارع-قنا-110877247711108",
+   "id": "110877247711108",
+   "name": "مزارع قنا",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "101724828638300": {
+   "url": "https://www.facebook.com/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D9%82%D9%86%D8%A7-101724828638300",
+   "slug": "مزارع-قنا-101724828638300",
+   "id": "101724828638300",
+   "name": "مزارع قنا",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "mazarieunaofficial": {
+   "url": "https://www.facebook.com/Mazarieunaofficial",
+   "slug": "mazarieunaofficial",
+   "id": "",
+   "name": "مزارعنا - Mazarieuna",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100083571022314": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D8%A8%D9%88%D8%B2%D9%8A%D8%AF-%D9%84%D9%84%D9%85%D8%A7%D8%B9%D8%B2-%D8%A7%D9%84%D8%A8%D9%88%D8%B1-Abo-Zeed-Farm-100083571022314",
+   "slug": "مزرعة-ابوزيد-للماعز-البور-abo-zeed-farm-100083571022314",
+   "id": "100083571022314",
+   "name": "مزرعة ابوزيد للماعز البور Abo Zeed Farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61595053943223": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D9%87-%D8%A7%D9%84%D8%AD%D8%A7%D8%AC-%D8%A3%D8%AD%D9%85%D8%AF-%D8%AD%D9%85%D9%88%D8%AF%D9%87-%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%87-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%88%D9%84-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%8A-61595053943223",
+   "slug": "مزرعه-الحاج-أحمد-حموده-للتمور-الفاخره-المجدول-والسيوي-61595053943223",
+   "id": "61595053943223",
+   "name": "مزرعه الحاج أحمد حموده للتمور الفاخره المجدول والسيوي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-30",
+   "collected_at": "2026-12-30",
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من متصفح حقيقي"
