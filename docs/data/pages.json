@@ -1,7 +1,359 @@
 {
- "updated_at": "2026-12-31 01:04",
- "count": 124,
+ "updated_at": "2026-12-31 15:37",
+ "count": 146,
  "pages": [
+  {
+   "url": "https://www.facebook.com/egypt4ostrich",
+   "slug": "egypt4ostrich",
+   "id": "",
+   "name": "نعام مصر للإنتاج الحيواني",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%86%D8%B7%D8%B1%D9%88%D9%86-105137704734390",
+   "slug": "مزرعة-وادي-النطرون-105137704734390",
+   "id": "105137704734390",
+   "name": "مزرعة وادي النطرون",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%86%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B5%D8%AF%D9%82%D8%A7%D8%A1-61581762693710",
+   "slug": "مزرعة-نعام-الأصدقاء-61581762693710",
+   "id": "61581762693710",
+   "name": "مزرعة نعام الأصدقاء",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/loran.farm",
+   "slug": "loran.farm",
+   "id": "",
+   "name": "مزرعة لوران",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%B9%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D8%AF%D9%89-%D8%A7%D9%84%D9%86%D8%B7%D8%B1%D9%88%D9%86-Family-Farm-100067929093930",
+   "slug": "مزرعة-بيت-العيلة-وادى-النطرون-family-farm-100067929093930",
+   "id": "100067929093930",
+   "name": "مزرعة بيت العيلة وادى النطرون Family Farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/Mazra3t.bayt.alaranb",
+   "slug": "mazra3t.bayt.alaranb",
+   "id": "",
+   "name": "مزرعة بيت الارانب",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF-%D9%84%D8%B9%D9%86%D8%A8-%D8%A7%D9%84%D9%81%D9%84%D9%8A%D9%85-100063605809534",
+   "slug": "مزرعة-الوليد-لعنب-الفليم-100063605809534",
+   "id": "100063605809534",
+   "name": "مزرعة الوليد لعنب الفليم",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-100064086699402",
+   "slug": "مزرعة-الغربية-100064086699402",
+   "id": "100064086699402",
+   "name": "مزرعة الغربية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%A7%D8%BA%D9%86%D8%A7%D9%85-%D9%88-%D8%A7%D9%84%D8%A7%D8%A8%D9%82%D8%A7%D8%B1-61575553000936",
+   "slug": "مزرعة-الخيرات-للاغنام-و-الابقار-61575553000936",
+   "id": "61575553000936",
+   "name": "مزرعة الخيرات للاغنام و الابقار",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/7obGnon",
+   "slug": "7obgnon",
+   "id": "",
+   "name": "مزرعة أرانب",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/mzar.wady.alntrwn.2025",
+   "slug": "mzar.wady.alntrwn.2025",
+   "id": "",
+   "name": "مزارع وادي النطرون",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D9%86%D8%B9%D8%A7%D9%85-%D9%85%D8%B5%D8%B1-Egypt-ostrich-farms-100064372104481",
+   "slug": "مزارع-نعام-مصر-egypt-ostrich-farms-100064372104481",
+   "id": "100064372104481",
+   "name": "مزارع نعام مصر Egypt ostrich farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/alimohmadin",
+   "slug": "alimohmadin",
+   "id": "",
+   "name": "مزارع علي محمدين - أرنب",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/Farmsalyousif",
+   "slug": "farmsalyousif",
+   "id": "",
+   "name": "مزارع اليوسفية للنعام والإنتاج الحيواني",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/nobarea",
+   "slug": "nobarea",
+   "id": "",
+   "name": "مزارع النوبارية للأمن الغذائي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/AlnwbarytLtswyqAlaradyAlzrayt",
+   "slug": "alnwbarytltswyqalaradyalzrayt",
+   "id": "",
+   "name": "النوبارية للتنمية الزراعية واستصلاح الاراضى",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/nobareyafarms",
+   "slug": "nobareyafarms",
+   "id": "",
+   "name": "النوبارية - طنطا",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/OctoberSixthforAgriculturalProjects",
+   "slug": "octobersixthforagriculturalprojects",
+   "id": "",
+   "name": "السادس من أكتوبر للمشروعات الزراعية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D8%A3%D8%B1%D8%A7%D9%86%D8%A8-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-100057246228167",
+   "slug": "أرانب-الخير-100057246228167",
+   "id": "100057246228167",
+   "name": "أرانب الخير",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/zayedfarm",
+   "slug": "zayedfarm",
+   "id": "",
+   "name": "Zayed Farm - مزرعة زايد",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/EgyptianOstrichFarms",
+   "slug": "egyptianostrichfarms",
+   "id": "",
+   "name": "Egyptian Ostrich Farms - مزارع نعام مصر",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/algharbiafarm",
+   "slug": "algharbiafarm",
+   "id": "",
+   "name": "Algharbia Farms مزارع الغربية",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2026-12-31",
+   "collected_at": "2026-12-31",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
   {
    "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D9%87-%D8%A7%D9%84%D8%AD%D8%A7%D8%AC-%D8%A3%D8%AD%D9%85%D8%AF-%D8%AD%D9%85%D9%88%D8%AF%D9%87-%D9%84%D9%84%D8%AA%D9%85%D9%88%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%AE%D8%B1%D9%87-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%88%D9%84-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%8A-61595053943223",
    "slug": "مزرعه-الحاج-أحمد-حموده-للتمور-الفاخره-المجدول-والسيوي-61595053943223",
