@@ -199,13 +199,14 @@ tools cloud_browser execute-js --lease-id <LEASE> --tab-id <TAB> --json \
 
 ---
 
-## الخطوة 7 — حدّث ملف آخر حصاد
+## الخطوة 7 — ملف آخر حصاد (بيتكتب لوحده)
 
-```bash
-python3 -c "import json,datetime;now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime('%Y-%m-%d %H:%M');json.dump({'last_harvest':now,'topic':'<الموضوع>'},open('data/last_harvest.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)"
-```
+`data/last_harvest.json` بقى بيتكتب من جوه `finder.py` نفسه (`write_last_harvest`) في آخر أي تشغيل ناجح،
+سواء حصاد من المتصفح (`--import`) أو حصاد عادي. **مش خطوة يدوية، ومتحاولش تكتبه بإيدك.**
 
-ثم ادفعه (نفس PUT في الخطوة 5). من غيره، الـwake هيفضل يصحى على نفس الطلب كل شوية.
+- لو شغّلت الحصاد بالطريقة الصح، الملف هيتحدّث لوحده وهتلاقيه في الفرق اللي هتدفعه (`data/`).
+- لو لقيت الملف أقدم من `data/last_run.json`، يبقى الحصاد ما اشتغلش صح: اعمله من الأول بدل ما تكتب التاريخ بإيدك.
+- الـworkflow نفسه فيه خطوة «فحص تحديث last_harvest» بتفشل لو الملف أقدم من آخر تشغيل ناجح، فالحالة دي مش هتعدي صامتة.
 
 ---
 
