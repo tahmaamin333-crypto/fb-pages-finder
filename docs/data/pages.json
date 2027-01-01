@@ -1,7 +1,215 @@
 {
- "updated_at": "2027-01-01 00:55",
- "count": 146,
+ "updated_at": "2027-01-01 16:05",
+ "count": 159,
  "pages": [
+  {
+   "url": "https://www.facebook.com/FamilyFarmar",
+   "slug": "familyfarmar",
+   "id": "",
+   "name": "مزرعتنا السعيدة",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/TeOuroFarm",
+   "slug": "teourofarm",
+   "id": "",
+   "name": "مزرعة تي أورو",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%B9%D8%B2-%D9%88%D8%A7%D9%84%D8%A7%D8%BA%D9%86%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-61581698946277",
+   "slug": "مزرعة-الماعز-والاغنام-المتخصصة-61581698946277",
+   "id": "61581698946277",
+   "name": "مزرعة الماعز والاغنام المتخصصة",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%B7%D8%A8%D8%A9-1764577737191408",
+   "slug": "مزرعة-الخطاطبة-1764577737191408",
+   "id": "1764577737191408",
+   "name": "مزرعة الخطاطبة",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/AlYoussefFarms",
+   "slug": "alyousseffarms",
+   "id": "",
+   "name": "مزرعة ال يوسف للإنتاج الحيواني",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/Nouranducks",
+   "slug": "nouranducks",
+   "id": "",
+   "name": "مزارع نوران للبط المسكوفي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%A8%D8%B7-%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF-%D8%A7%D8%AD%D9%84%D9%8A-%D8%A8%D8%B7-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-61558474232758",
+   "slug": "مزارع-بط-العابد-احلي-بط-في-مصر-61558474232758",
+   "id": "61558474232758",
+   "name": "مزارع بط العابد احلي بط في مصر",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/belalbebo6666",
+   "slug": "belalbebo6666",
+   "id": "",
+   "name": "مزارع السعدنى",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/ElQaysarCo",
+   "slug": "elqaysarco",
+   "id": "",
+   "name": "شركه القيصر للأنتاج الحيواني",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/ElAbedDucks",
+   "slug": "elabedducks",
+   "id": "",
+   "name": "بط العابد El Abed Ducks",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/Teriakfarms",
+   "slug": "teriakfarms",
+   "id": "",
+   "name": "Teriak Farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/GreenFarmEgypt",
+   "slug": "greenfarmegypt",
+   "id": "",
+   "name": "Green Farm - جرين فارم",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  {
+   "url": "https://www.facebook.com/elbahafarms2020",
+   "slug": "elbahafarms2020",
+   "id": "",
+   "name": "Elbaha Farms",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-01",
+   "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
   {
    "url": "https://www.facebook.com/egypt4ostrich",
    "slug": "egypt4ostrich",
