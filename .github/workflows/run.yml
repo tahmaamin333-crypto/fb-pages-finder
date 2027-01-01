@@ -53,6 +53,36 @@ jobs:
         run: python3 finder.py --from-issue
       - name: البحث عن اللينكات
         run: python3 finder.py
+      - name: فحص تحديث last_harvest
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          from datetime import datetime
+          fmt = "%Y-%m-%d %H:%M"
+          def load(path):
+              try:
+                  return json.load(open(path, encoding="utf-8"))
+              except Exception as e:
+                  print("تعذّر قراءة %s: %s" % (path, e))
+                  sys.exit(1)
+          lh = load("data/last_harvest.json").get("last_harvest", "")
+          lr = load("data/last_run.json").get("last_run", "")
+          try:
+              a = datetime.strptime(lh, fmt)
+          except Exception:
+              print("last_harvest.json فيه تاريخ غير صالح: %r" % lh)
+              sys.exit(1)
+          b = None
+          if lr:
+              try:
+                  b = datetime.strptime(lr, fmt)
+              except Exception:
+                  b = None
+          if b and a < b:
+              print("last_harvest أقدم من آخر تشغيل ناجح: %s < %s" % (lh, lr))
+              sys.exit(1)
+          print("last_harvest محدّث: %s" % lh)
+          PY
       - name: حفظ النتيجة
         run: |
           git config user.name "fb-pages-bot"
