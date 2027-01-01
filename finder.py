@@ -723,6 +723,14 @@ def collect(cfg, probe=False):
     return cands, sorted(set(engines_ok)), notes, per_engine
 
 
+def write_last_harvest(stats):
+    """اكتب data/last_harvest.json من نفس إحصائيات التشغيل الناجح."""
+    payload = {"last_harvest": stats.get("last_run") or now_local(),
+               "topic": stats.get("topic", "")}
+    with open(os.path.join(DATA_DIR, "last_harvest.json"), "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    log("last_harvest: %s (%s)" % (payload["last_harvest"], payload["topic"]))
+
 def import_harvest(path):
     """استيراد لينكات متجمّعة من متصفح حقيقي: كل سطر لينك ثم تاب ثم الاسم."""
     cfg = load_config()
@@ -776,6 +784,7 @@ def import_harvest(path):
              "total": len(rows), "new_this_run": added, "engines_ok": ["browser"], "engine_notes": {}}
     with open(os.path.join(DATA_DIR, "last_run.json"), "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)
+    write_last_harvest(stats)
     write_dashboard(cfg, rows, stats)
     log("استيراد: %d جديد، %d مرفوض، الإجمالي %d" % (added, skipped, len(rows)))
 
@@ -925,6 +934,7 @@ def main():
     }
     with open(os.path.join(DATA_DIR, "last_run.json"), "w", encoding="utf-8") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)
+    write_last_harvest(stats)
     write_dashboard(cfg, rows, stats)
     log("تم: %d لينك، منهم %d متحقَّق منهم، النهاردة %d"
         % (len(rows), sum(1 for p in rows if p.get("verified")), stats["new_this_run"]))
