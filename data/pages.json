@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 00:58",
+ "updated_at": "2027-01-02 09:22",
  "topic": "مزارع",
  "place": "مصر",
  "pages": {
@@ -2543,6 +2543,278 @@
    ],
    "first_seen": "2027-01-01",
    "collected_at": "2027-01-01",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "nakheelfarm": {
+   "url": "https://www.facebook.com/nakheelfarm",
+   "slug": "nakheelfarm",
+   "id": "",
+   "name": "Nakheel Farm مزرعة نخيل",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "mahaseel": {
+   "url": "https://www.facebook.com/Mahaseel",
+   "slug": "mahaseel",
+   "id": "",
+   "name": "محاصيل للاستثمار الزراعي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61595236438157": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%AD%D8%B3%D8%A7%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-61595236438157",
+   "slug": "مزرعة-أبناء-حساني-بالوادي-الجديد-61595236438157",
+   "id": "61595236438157",
+   "name": "مزرعة أبناء حساني بالوادي الجديد",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100080973961982": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-Elemam-farm-100080973961982",
+   "slug": "مزرعة-الإمام-elemam-farm-100080973961982",
+   "id": "100080973961982",
+   "name": "مزرعة الإمام Elemam farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61588404068443": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D8%A7%D8%AE%D9%84%D8%A7%D8%B5-61588404068443",
+   "slug": "مزرعة-الاخلاص-61588404068443",
+   "id": "61588404068443",
+   "name": "مزرعة الاخلاص",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "alkhyrfarm": {
+   "url": "https://www.facebook.com/alkhyrfarm",
+   "slug": "alkhyrfarm",
+   "id": "",
+   "name": "مزرعة الخير بالوادي الجديد",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61579773220845": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84-%D8%A8%D9%86-%D9%8A%D8%B4%D9%88-61579773220845",
+   "slug": "مزرعة-النخيل-بن-يشو-61579773220845",
+   "id": "61579773220845",
+   "name": "مزرعة النخيل بن يشو",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "wadifarm": {
+   "url": "https://www.facebook.com/WadiFarm",
+   "slug": "wadifarm",
+   "id": "",
+   "name": "مزرعة الوادي - WadiFarm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "alwaddifarm": {
+   "url": "https://www.facebook.com/alwaddifarm",
+   "slug": "alwaddifarm",
+   "id": "",
+   "name": "مزرعة الوادي Alwadi farm",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61573096108765": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D9%86%D8%AE%D9%8A%D9%84-61573096108765",
+   "slug": "مزرعة-الوطني-للنخيل-61573096108765",
+   "id": "61573096108765",
+   "name": "مزرعة الوطني للنخيل",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "alnakhilfarmforrent": {
+   "url": "https://www.facebook.com/AlnakhilFarmforRent",
+   "slug": "alnakhilfarmforrent",
+   "id": "",
+   "name": "مزرعة شاليه النخيل",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "almajdcustomsclearance": {
+   "url": "https://www.facebook.com/AlMajdCustomsClearance",
+   "slug": "almajdcustomsclearance",
+   "id": "",
+   "name": "مزرعة طيور ابو عدي السويس",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100453338014836": {
+   "url": "https://www.facebook.com/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%85%D8%AD%D8%A7%D8%B5%D9%8A%D9%84-100453338014836",
+   "slug": "مزرعة-محاصيل-100453338014836",
+   "id": "100453338014836",
+   "name": "مزرعة محاصيل",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100078996012265": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD-%D9%84%D9%84%D8%A3%D8%A8%D9%82%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D8%A8%D8%A9-100078996012265",
+   "slug": "مزرعة-مطروح-للأبقار-الحلابة-100078996012265",
+   "id": "100078996012265",
+   "name": "مزرعة مطروح للأبقار الحلابة",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100076468385100": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D9%86%D8%AE%D9%8A%D9%84-100076468385100",
+   "slug": "مزرعة-نخيل-100076468385100",
+   "id": "100076468385100",
+   "name": "مزرعة نخيل",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "100068018130525": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D9%87-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3-100068018130525",
+   "slug": "مزرعه-السويس-100068018130525",
+   "id": "100068018130525",
+   "name": "مزرعه السويس",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
+   "verified": false,
+   "status": "صفحة (من نتيجة بحث جوجل)",
+   "note": "من متصفح حقيقي"
+  },
+  "61575244632333": {
+   "url": "https://www.facebook.com/p/%D9%85%D8%B2%D8%B1%D8%B9%D9%87-%D8%B9%D8%A8%D8%AF%D9%87-%D8%B4%D9%88%D9%85%D8%A7%D9%86-%D9%84%D9%84%D9%85%D8%A7%D8%B9%D8%B2-%D8%A7%D9%84%D9%82%D8%A8%D8%B1%D8%B5%D9%8A-61575244632333",
+   "slug": "مزرعه-عبده-شومان-للماعز-القبرصي-61575244632333",
+   "id": "61575244632333",
+   "name": "مزرعه عبده شومان للماعز القبرصي",
+   "topic": "مزارع",
+   "place": "مصر",
+   "engines": [
+    "browser"
+   ],
+   "first_seen": "2027-01-02",
+   "collected_at": "2027-01-02",
    "verified": false,
    "status": "صفحة (من نتيجة بحث جوجل)",
    "note": "من متصفح حقيقي"
